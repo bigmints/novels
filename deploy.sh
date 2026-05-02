@@ -1,5 +1,5 @@
 #!/bin/bash
-
+set -e
 # Set the base deployment directory
 DEPLOY_DIR="dist_all"
 mkdir -p $DEPLOY_DIR
