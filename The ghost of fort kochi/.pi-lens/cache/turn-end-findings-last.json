@@ -1,0 +1,3 @@
+{
+  "signature": "src/index.css::🕸️ Impact cascade from edited file:\nChanged symbols: Home\nDirect importers: App.jsx\nDirect callers: App.jsx\nCheck next: App.jsx\nRisk: high fanout"
+}

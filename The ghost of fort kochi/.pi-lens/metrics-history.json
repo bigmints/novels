@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "files": {
+    "src/views/Home.jsx": {
+      "latest": {
+        "commit": "fcbc301",
+        "timestamp": "2026-04-23T12:43:07.367Z",
+        "mi": 46.1,
+        "cognitive": 1,
+        "nesting": 2,
+        "lines": 38,
+        "maxCyclomatic": 2,
+        "entropy": 4.56
+      },
+      "history": [
+        {
+          "commit": "fcbc301",
+          "timestamp": "2026-04-23T12:43:07.367Z",
+          "mi": 46.1,
+          "cognitive": 1,
+          "nesting": 2,
+          "lines": 38,
+          "maxCyclomatic": 2,
+          "entropy": 4.56
+        }
+      ],
+      "trend": "stable"
+    }
+  },
+  "capturedAt": "2026-04-23T12:43:12.369Z"
+}
