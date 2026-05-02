@@ -4,7 +4,7 @@ import Chapter from './views/Chapter';
 
 function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <div className="app-container">
         <nav className="glass-nav">
           <div className="nav-content">
