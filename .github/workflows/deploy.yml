@@ -16,13 +16,23 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Build Projects
+        run: |
+          chmod +x ./deploy.sh
+          ./deploy.sh
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.' # Upload the entire repository root
+          path: './dist_all' # Upload the compiled output
 
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v4
